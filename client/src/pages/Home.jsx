@@ -7,7 +7,7 @@ function Home() {
         <h1>Welcome to Nexus</h1>
 
         <p>
-          Create. Connect. Summarise.
+          Write. Publish. Reflect.
         </p>
 
         <Link to="/create" className="button">

@@ -76,7 +76,7 @@ mongoose
 
 app.get("/", (req, res) => {
   res.json({
-    message: "Mini AI Blog API is running",
+    message: "Northline Journal API is running",
   });
 });
 

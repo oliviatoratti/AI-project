@@ -82,7 +82,7 @@ function Login({ setUser }) {
         <h1>Welcome Back</h1>
 
         <p className="page-description">
-          Log in to continue exploring Nexus.
+          Log in to continue with your writing.
         </p>
 
         <form onSubmit={handleSubmit}>

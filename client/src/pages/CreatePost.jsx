@@ -30,7 +30,7 @@ function CreatePost() {
       console.error("AI error:", error);
 
       alert(
-        "AI summary is currently unavailable. You can still publish your post."
+        "Summary generation is currently unavailable. You can still publish your post."
       );
     } finally {
       setLoading(false);
@@ -87,7 +87,7 @@ function CreatePost() {
         <h1>Create Post</h1>
 
         <p className="page-description">
-          Share your thoughts with the world.
+          Share your thoughts.
         </p>
 
         <form onSubmit={handleSubmit}>
@@ -121,18 +121,18 @@ function CreatePost() {
           >
             {loading
               ? "✨ Generating summary..."
-              : "✨ Generate AI Summary"}
+              : "✨ Create Quick Summary"}
           </button>
 
           {loading && (
             <div className="summary-box loading">
-              <p>✨ AI is reading your article...</p>
+              <p>✨ Pulling together a short summary...</p>
             </div>
           )}
 
           {summary && !loading && (
             <div className="summary-box">
-              <h3>✨ AI Summary</h3>
+              <h3>✨ Quick Summary</h3>
               <p>{summary}</p>
             </div>
           )}

@@ -100,7 +100,7 @@ function Article() {
 
         {post.summary && (
           <section className="article-summary">
-            <h2>✨ AI Summary</h2>
+            <h2>✨ Summary</h2>
 
             <p>{post.summary}</p>
           </section>

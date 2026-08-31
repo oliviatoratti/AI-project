@@ -91,7 +91,7 @@ function MyPosts() {
 
               {post.summary && (
                 <div className="summary-box">
-                  <strong>✨ AI Summary</strong>
+                  <strong>✨ Summary</strong>
                   <p>{post.summary}</p>
                 </div>
               )}
