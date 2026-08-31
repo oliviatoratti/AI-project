@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+*.local
+.DS_Store
+Thumbs.db
+coverage/
+.vite/
+
+# keep example env files if you add them
+!.env.example
